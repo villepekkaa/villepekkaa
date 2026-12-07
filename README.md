@@ -6,7 +6,7 @@ I build things that have to hold up. In software that means security from the fi
  
 ## Looking for
  
-My first software developer role (security or backend), a trainee spot or a thesis project. Based in Oulu, open to on-site, hybrid or remote. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/alavuotunki/).
+My first software developer role (security, backend, web or embedded), a trainee spot or a thesis project. Based in Oulu, open to on-site, hybrid or remote. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/alavuotunki/).
  
 ## What I work with
  
