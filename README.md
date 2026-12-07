@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Ville-Pekka Alavuotunki
+## Hi there, I'm Ville-Pekka Alavuotunki 👋
  
 Software engineering student at Oulu University of Applied Sciences (Oamk), graduating in spring 2027. Before software I spent almost 20 years in roofing, construction and damage inspection.
  
