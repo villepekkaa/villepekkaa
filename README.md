@@ -2,7 +2,7 @@
  
 Software engineering student at Oulu University of Applied Sciences (Oamk), graduating in spring 2027. Before software I spent almost 20 years in roofing, construction and damage inspection.
  
-I care about building software securely from the first commit: security gates in CI, hardened dev environments and embedded Linux.
+I build things that have to hold up. In software that means security from the first commit: checks in CI, hardened dev environments and no secrets in the repo.
  
 ## Looking for
  
